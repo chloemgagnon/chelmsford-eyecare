@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-fr="Prendre rendez-vous | Centre de soins oculaires Chelmsford">Book an Appointment | Chelmsford Eyecare Centre</title>
+  <meta name="description" content="Book an eye exam at Chelmsford Eyecare Centre. Leave your number and we'll call you back. Exams available next week. New patients welcome." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <section class="page-hero">
+    <div class="ring"></div>
+    <div class="container">
+      <span class="eyebrow" data-fr="Prendre rendez-vous">Book an appointment</span>
+      <h1 data-fr="Laissez votre numéro. <em>On s'occupe du reste.</em>">Leave your number. <em>We'll do the rest.</em></h1>
+      <p class="lead" data-fr="Pas de formulaires compliqués. Dites-nous comment vous joindre, et notre équipe d'accueil bilingue vous rappellera pour trouver un moment qui vous convient. Des examens sont disponibles dès la semaine prochaine!">No complicated forms. Just tell us how to reach you and our friendly, bilingual front desk team will call you back to find a time that works. Exams are available as soon as next week!</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container form-wrap">
+      <form class="callback reveal">
+        <div class="form-fields">
+          <h3 data-fr="On vous rappelle!">We'll call you!</h3>
+          <p class="sub" data-fr="Ça prend moins de 30 secondes.">Takes less than 30 seconds.</p>
+          <div class="form-grid">
+            <div>
+              <label for="name" data-fr="Votre nom">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" />
+            </div>
+            <div>
+              <label for="phone" data-fr="Numéro de téléphone *">Phone number *</label>
+              <input id="phone" name="phone" type="tel" required autocomplete="tel" />
+            </div>
+            <div class="full">
+              <label data-fr="Est-ce votre première visite?">Are you a new patient?</label>
+              <div class="choice-row">
+                <label><input type="radio" name="patient" value="New patient" checked /><span data-fr="Oui, première visite">Yes, I'm new</span></label>
+                <label><input type="radio" name="patient" value="Returning patient" /><span data-fr="Non, ce n'est pas ma première visite">No, I've been before</span></label>
+              </div>
+            </div>
+            <div>
+              <label for="reason" data-fr="Raison de la visite">Reason for visit</label>
+              <select id="reason" name="reason">
+                <option value="Eye exam" data-fr="Examen de la vue">Eye exam</option>
+                <option value="Child's eye exam" data-fr="Examen pour enfant">Child's eye exam</option>
+                <option value="Diabetic eye exam" data-fr="Examen pour diabétique">Diabetic eye exam</option>
+                <option value="Contact lenses" data-fr="Lentilles cornéennes">Contact lenses</option>
+                <option value="Glasses / frames" data-fr="Lunettes / montures">Glasses / frames</option>
+                <option value="Something else" data-fr="Autre chose">Something else</option>
+              </select>
+            </div>
+            <div>
+              <label for="time" data-fr="Meilleur moment pour appeler">Best time to call</label>
+              <select id="time" name="best_time">
+                <option value="Any time" data-fr="N'importe quand">Any time</option>
+                <option value="Morning" data-fr="Le matin">Morning</option>
+                <option value="Afternoon" data-fr="L'après-midi">Afternoon</option>
+              </select>
+            </div>
+          </div>
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="btn btn-primary big-btn" data-fr="Rappelez-moi →">Call Me Back →</button>
+          <p class="form-note" data-fr="<strong>Urgence oculaire?</strong> N'attendez pas notre appel : appelez-nous directement au (705) 855-4502."><strong>Eye emergency?</strong> Don't wait for a call back. Please call us directly at (705) 855-4502.</p>
+        </div>
+        <div class="form-success">
+          <h3 data-fr="Merci! 💛">Thank you! 💛</h3>
+          <p data-fr="Nous avons bien reçu votre demande. Notre équipe vous appellera très bientôt pour fixer votre rendez-vous.">We've got your request. Our team will give you a call very soon to set up your appointment.</p>
+        </div>
+        <div class="form-error">
+          <h3 data-fr="Oups!">Oops!</h3>
+          <p data-fr="Votre demande n'a pas pu être envoyée. Appelez-nous au <a href='tel:+17058554502'>(705) 855-4502</a>.">Something went wrong sending your request. Please call us at <a href="tel:+17058554502">(705) 855-4502</a>.</p>
+        </div>
+      </form>
+
+      <aside style="display: grid; gap: 22px;">
+        <div class="info-card reveal" style="background: var(--tan); border: 0;">
+          <span class="eyebrow" style="color: var(--espresso);" data-fr="Bientôt disponible">Coming up soon</span>
+          <h3 data-fr="Examens dès la semaine prochaine">Exams available next week</h3>
+          <p style="font-size: .95rem; margin-top: 10px;" data-fr="Le Dr Karan Joshi vient de se joindre à notre équipe et a des disponibilités dès la semaine prochaine. Pas besoin d'attendre des mois!">Dr. Karan Joshi has just joined our team and has openings as soon as next week. No waiting months for an appointment!</p>
+        </div>
+        <div class="info-card reveal">
+          <h3 data-fr="Heures d'ouverture">Office hours</h3>
+          <ul class="hours" data-hours></ul>
+        </div>
+        <div class="info-card reveal" style="background: var(--navy); color: var(--sky); border: 0;">
+          <span class="eyebrow" style="color: var(--tan);" data-fr="Vous préférez appeler?">Prefer to call?</span>
+          <h3 style="color: var(--cream);" data-fr="Nous sommes là pour vous.">We're here for you.</h3>
+          <p style="font-size: .95rem; margin-top: 10px;" data-fr="Service en français et en anglais à l'accueil.">Service in English and French at our front desk.</p>
+          <a href="tel:+17058554502" class="btn btn-light" style="margin-top: 18px;">(705) 855-4502</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
